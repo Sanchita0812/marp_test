@@ -1,112 +1,119 @@
 ---
 marp: true
-theme: default
+theme: custom-tech
 paginate: true
-title: Quarterly Earnings Report
-description: Interactive financial presentation using Marp
+_paginate: true
+title: Product Documentation Overview
+author: Sanchita Kiran
 ---
 
-<!-- _class: lead -->
+<!-- theme: custom-tech -->
+<style>
+section {
+  font-family: "Segoe UI", sans-serif;
+}
+h1 {
+  color: #0055aa;
+  text-shadow: 2px 2px #d0e0ff;
+}
+footer {
+  font-size: 12px;
+  color: #555;
+}
+code {
+  background: #f3f7ff;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+</style>
 
-# **Q2 Earnings Report**
+# Product Documentation Overview
 
-### Interactive Financial Overview
+Understanding the architecture, workflows, deployment, and lifecycle of our software product.
 
-Prepared by: **Technical Consultant**
-
-📧 **24f2007188@ds.study.iitm.ac.in**
-
----
-
-## Revenue Snapshot (Markdown Slide)
-
-- **Total Revenue:** \$120M  
-- **YoY Growth:** **12%**
-- **Net Income:** \$24M
-- **EPS:** \$1.32  
-
----
-
-## Business Units
-
-1. Retail Banking  
-2. Corporate Lending  
-3. Investment Services  
-
-*All values are illustrative for demo purposes.*
-
----
-
-## Key KPIs
-
-*(Items will appear incrementally when presenting)*
-
-- Return on Equity (ROE): **15.2%**
-- Cost-to-Income Ratio: **49%**
-- Non-Performing Assets (NPA): **2.1%**
+**Contact:** 24f2007188@ds.study.iitm.ac.in
 
 ---
 
-## Risk Engine Code Example
+## Why Documentation Matters
 
-```python
-import pandas as pd
+- Improves onboarding time
+- Enables collaborative development
+- Ensures maintainability
+- Simplifies release planning
 
-def value_at_risk(returns: pd.Series, alpha: float = 0.95):
-    """
-    Simple historical Value at Risk (VaR) estimate.
-    """
-    return returns.quantile(1 - alpha)
+> Our documentation is version-controlled and auto-generated using CI pipelines.
 
-portfolio_var = value_at_risk(portfolio_returns, alpha=0.99)
-print(f"Estimated 99% one-day VaR: {portfolio_var:.2f}")
 ---
 
-## **Valuation: Net Present Value (NPV)**
+## Documentation Pipeline
 
-We value project cash flows using:
+```mermaid
+flowchart TD
+A[Source Markdown] --> B[Version Control (Git)]
+B --> C[Marp Rendering]
+C --> D[PDF / HTML / PPTX]
+---
 
+# Documentation Pipeline
+
+Each update triggers a build step, ensuring docs remain synced with code releases.
+
+---
+
+## Algorithmic Complexity
+
+We analyze core API performance:
+
+### **Time Complexity for Data Fetch**
 \[
-NPV = \sum_{t=1}^{T} \frac{CF_t}{(1+r)^t}
+T(n) = O(n \log n)
 \]
 
-**Where:**
-
-- \(CF_t\): Cash flow at time \(t\)
-- \(r\): Discount rate
-
----
-
-## **Quarterly Valuation Result**
-
+### **Space Complexity for Indexing**
 \[
-NPV = \$18.4M,\quad r = 8\%
+S(n) = O(n)
 \]
 
-A positive NPV indicates value creation and supports strategic continuation of capital investments.
+These equations help profile scalability as services grow.
 
 ---
 
-## **Next Steps**
+## UI Component Architecture
 
-- Deep dive by business unit
-- Scenario analysis for H2
-- Refinement of risk models
+- Modular design  
+- Reusable components  
+- Theming via configuration files  
+- Compatible with i18n and a11y standards  
+
+```js
+const loadConfig = (theme) => applyTheme(theme);
+---
+
+<!-- bg: https://images.unsplash.com/photo-1555066931-4365d14bab8c -->
+# Visual Overview
+
+Our dashboard integrates:
+
+- Real-time metrics  
+- ML-powered recommendations  
+- Automated reporting  
+
+*(Background image applied using Marp slide directives)*
 
 ---
 
-## **Thank You!**
+## Custom Styling Advantages
 
-### Questions?
-
-📧 **24f2007188@ds.study.iitm.ac.in**
-
-<!-- _class: notes -->
-
-**Speaker Notes:**
-
-- Emphasize that NPV is a standard tool in capital budgeting
-- Highlight why a positive NPV supports moving forward
-- Connect valuation insights with proposed next steps
+- Easily updated in Git workflows  
+- Reusable across microservices  
+- Unified branding for stakeholders  
 
 ---
+
+# Thank You!
+
+**Documentation Team**  
+**Email:** 24f2007188@ds.study.iitm.ac.in**
+
+Version-controlled documentation improves product stability and engineering efficiency.
