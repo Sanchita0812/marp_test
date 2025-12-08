@@ -48,18 +48,20 @@ Understanding the architecture, workflows, deployment, and lifecycle of our soft
 
 ## Documentation Pipeline
 
-```mermaid
-flowchart TD
-A[Source Markdown] --> B[Version Control (Git)]
-B --> C[Marp Rendering]
-C --> D[PDF / HTML / PPTX]
----
-
-# Documentation Pipeline
-
 Each update triggers a build step, ensuring docs remain synced with code releases.
 
+```mermaid
+flowchart TD
+    A[Source Markdown] --> B[Version Control (Git)]
+    B --> C[Marp Rendering]
+    C --> D[PDF / HTML / PPTX]
+Each update triggers a build step, ensuring docs remain synced with code releases.
 ---
+
+
+
+
+
 
 ## Algorithmic Complexity
 
