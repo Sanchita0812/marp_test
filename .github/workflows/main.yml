@@ -1,0 +1,20 @@
+name: marp-to-pages
+on:
+  push:
+    branches: [ main ] # or 'master', check your branch name
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Build & Deploy to Pages
+        uses: marp-team/action-marp-to-pages@v2
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./ # Where your .md file is
